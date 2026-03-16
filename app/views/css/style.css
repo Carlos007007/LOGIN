@@ -1,0 +1,497 @@
+@font-face {
+    font-family: 'roboto';
+    src: url('../webfonts/Roboto.woff2') format('woff2'),
+        url('../webfonts/Roboto.woff') format('woff'),
+        url('../webfonts/Roboto.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'roboto condensed';
+    src: url('../webfonts/Roboto-condensed-light.woff2') format('woff2'),
+        url('../webfonts/Roboto-condensed-light.woff') format('woff'),
+        url('../webfonts/Roboto-condensed-light.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --color-two: rgba(33, 33, 33, 1);
+    --color-three: #EC5252;
+
+    --border-color: rgba(255, 255, 255, .1);
+    --bg-color: rgba(15, 15, 15, 1);
+
+    --link-color: #3273dc;
+    --link-hover: #1851B4;
+
+    --text-color: rgb(241, 241, 241);
+    --text-color-two: rgb(170, 170, 170);
+}
+
+body,
+html {
+    font-family: 'roboto';
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+a {
+    color: var(--link-color);
+}
+
+a:hover {
+    color: var(--link-hover);
+}
+
+.full-box {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.div-bordered,
+.dashboard-container {
+    border: 1px solid var(--border-color);
+}
+
+.border-bottom {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dashboard-container {
+    padding: 30px 15px;
+    border-radius: 4px;
+    color: var(--text-color);
+    background-color: var(--color-two);
+}
+
+.radio-avatar-img {
+    width: 125px;
+    height: 125px;
+    padding: 15px;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: transparent;
+}
+
+.form-outline .form-control.disabled,
+.form-outline .form-control:disabled,
+.form-outline .form-control[readonly] {
+    background-color: #FFF;
+}
+
+.list-group-item {
+    border: none;
+}
+
+.page-link.is-disabled {
+    background-color: initial;
+}
+
+/*  Scrolls */
+.scroll {
+    scrollbar-color: rgba(102, 107, 122, 1) rgba(29, 30, 34, 1);
+    scrollbar-width: thin;
+}
+
+.chip {
+    border-radius: 16px;
+    padding: 5px 15px;
+    border-width: 1.7px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.card-users {
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    font-family: 'roboto condensed';
+}
+
+.card-users .chip {
+    padding: 3px 10px;
+    font-size: 14px;
+}
+
+/*----------  Page 404 styles  ----------*/
+.container-404 {
+    background: var(--bg-color);
+    color: var(--text-color);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*----------  Page headers styles  ----------*/
+.page-header {
+    padding: 30px 20px 60px 20px;
+}
+
+.page-header .lead {
+    color: var(--text-color-two);
+}
+
+/*----------  Text Styles  ----------*/
+.font-roboto {
+    font-family: 'roboto';
+}
+
+.font-roboto-condensed {
+    font-family: 'roboto condensed';
+}
+
+/*----------  login Styles  ----------*/
+.login-background,
+.login-container {
+    width: 100vw;
+    height: 100vh;
+}
+
+.login-background {
+    background: no-repeat center #0f0c29 url("../assets/img/login.jpg");
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(15px);
+}
+
+.login-content {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    background-color: rgba(33, 33, 33, 0.8);
+    backdrop-filter: blur(9px);
+    padding: 30px 15px;
+    color: var(--color-two);
+    border-radius: 7px;
+}
+
+.login-icon {
+    color: var(--text-color-two);
+}
+
+/*----------  Page layout Styles  ----------*/
+.main-container {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+}
+
+.page-content,
+.nav-lateral {
+    height: 100%;
+    overflow: hidden;
+}
+
+.page-content,
+.nav-lateral-content {
+    overflow: auto;
+}
+
+.page-content {
+    position: relative;
+    padding-left: 300px;
+    transition: all .2s ease-in-out;
+    padding-bottom: 20px;
+}
+
+/*  Nav Lateral */
+.nav-lateral {
+    width: 300px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    transition: all .2s ease-in-out;
+}
+
+.nav-lateral-bg {
+    display: none;
+}
+
+.nav-lateral-content {
+    max-width: 300px;
+    height: 100%;
+    background-color: var(--color-two);
+    overflow-y: scroll;
+}
+
+.nav-lateral-bar {
+    height: 3px;
+    background-color: var(--color-three);
+}
+
+.nav-lateral-avatar {
+    padding: 40px 0;
+}
+
+.nav-lateral-avatar i {
+    display: none;
+}
+
+.nav-lateral-avatar img {
+    width: 50%;
+    margin: 0 auto;
+    display: block;
+    border: 4px solid #FFF;
+    border-radius: 100%;
+}
+
+.nav-lateral-avatar figcaption {
+    margin-top: 20px;
+    color: #FFF;
+}
+
+.nav-lateral-menu {
+    height: auto;
+}
+
+.nav-lateral-menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-lateral-menu ul li {
+    width: 100%;
+    height: auto;
+}
+
+.nav-lateral-menu ul li a {
+    display: block;
+    width: 100%;
+    height: 45px;
+    line-height: 45px;
+    text-decoration: none;
+    color: #FFF;
+    font-size: 17px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    transition: all .2s ease-in-out;
+}
+
+.nav-lateral-menu ul li a.active {
+    color: #FFF;
+    background-color: var(--color-three);
+}
+
+.nav-lateral-menu ul li a:hover {
+    color: #fff;
+    background-image: linear-gradient(to right, transparent, rgba(255, 255, 255, .1) 50%, transparent);
+}
+
+.nav-lateral-menu ul li ul {
+    display: none;
+    border: 1px solid var(--color-three);
+    background: rgba(33, 33, 33, 1);
+}
+
+.nav-lateral-menu ul li ul a {
+    padding-left: 45px;
+}
+
+.show-nav-lateral-submenu {
+    display: block !important;
+}
+
+.nav-lateral-menu .fa-chevron-down,
+.nav-lateral-menu .fa-chevron-up {
+    float: right;
+    height: 45px;
+    line-height: 45px;
+    margin-right: 7px;
+    transition: all .2s ease-in-out;
+}
+
+/*  Page content */
+.navbar-info {
+    height: 50px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+    padding-right: 10px;
+}
+
+.navbar-info a {
+    color: var(--text-color);
+    height: 50px;
+    min-width: 40px;
+    text-align: center;
+    line-height: 50px;
+    display: inline-block;
+    transition: all .2s ease-out;
+    user-select: none;
+}
+
+.navbar-info a:hover {
+    color: var(--color-three);
+}
+
+.navbar-info a:active,
+.navbar-info a:focus {
+    outline: none;
+}
+
+/*----------  Home Styles  ----------*/
+.tile-container {
+    text-align: center;
+    padding: 20px 25px;
+}
+
+.tile {
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    display: inline-block;
+    text-decoration: none;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    user-select: none;
+    transition: all .2s ease-in-out;
+    background-color: var(--color-two);
+}
+
+.tile:hover {
+    text-decoration: none;
+    border-color: var(--color-three);
+}
+
+.tile:focus,
+.tile:active {
+    outline: none;
+}
+
+.tile-tittle {
+    margin: 0;
+    width: 100%;
+    padding: 0;
+    height: 40px;
+    line-height: 40px;
+    box-sizing: border-box;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border-color);
+    transition: all .2s ease-in-out;
+    font-family: 'roboto condensed';
+}
+
+.tile:hover .tile-tittle {
+    color: #FFF;
+    border-color: var(--color-three);
+    background-color: var(--color-three);
+}
+
+.tile-icon {
+    width: 100%;
+    height: 160px;
+    box-sizing: border-box;
+    padding-top: 22px;
+}
+
+.tile-icon>i {
+    font-size: 80px;
+}
+
+.tile-icon>p {
+    font-family: 'roboto';
+    height: 35px;
+    line-height: 35px;
+}
+
+.tile:hover .tile-icon>i,
+.tile:hover .tile-icon>p {
+    color: var(--color-three);
+}
+
+
+/*====================================================================
+============================  Breakpoints ============================
+====================================================================*/
+@media (max-width: 576px) {}
+
+@media (max-width: 767px) {
+    .nav-lateral {
+        width: 100%;
+        overflow: hidden;
+        display: none;
+        background-image: none;
+    }
+
+    .nav-lateral.active {
+        display: block;
+        z-index: 9999;
+    }
+
+    .nav-lateral-bg {
+        width: 100%;
+        height: 100%;
+        background-color: rgba(3, 3, 3, .4);
+        position: relative;
+        display: block;
+        z-index: 2;
+    }
+
+    .nav-lateral-content {
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 3;
+        transform: translateX(-400px);
+        transition: all .3s ease-in-out;
+        background-color: var(--color-two);
+    }
+
+    .nav-lateral.active .nav-lateral-content {
+        transform: translateX(0);
+    }
+
+    .nav-lateral-avatar i {
+        height: 50px;
+        width: 50px;
+        line-height: 50px;
+        color: #FFF;
+        cursor: pointer;
+        font-size: 25px;
+        position: absolute;
+        top: 5px;
+        right: 0;
+        text-align: center;
+        display: block;
+        transition: all .2s ease-out;
+    }
+
+    .nav-lateral-avatar i:hover {
+        color: var(--color-three);
+    }
+
+    .page-content {
+        padding-left: 0;
+    }
+
+}
+
+@media (max-width: 991px) {}
+
+@media (min-width: 768px) {
+    .nav-lateral.active {
+        transform: translateX(-400px);
+    }
+
+    .page-content.active {
+        padding-left: 0;
+    }
+}
+
+@media (min-width: 1410px) {}
